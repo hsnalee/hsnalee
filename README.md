@@ -16,27 +16,7 @@
 
 ---
 
-## 🛠 Tech Stack
-
-- Python
-- PyTorch
-- TensorFlow
-- CUDA
-- Raspberry Pi
-- PicoScope
-- RTL-SDR
-- Docker
-- GCP
-
----
-
-## 📊 Current Research
-
-Working on **device fingerprinting using electromagnetic and power signals** for microcontroller authentication.
-
----
-
 ## 📫 Connect With Me
 
-- LinkedIn: https://linkedin.com/in/yourprofile
-- Email: your@email.com
+- LinkedIn: https://www.linkedin.com/in/hasanaarif/
+- Email: hasan.ali.arif@hotmail.com
