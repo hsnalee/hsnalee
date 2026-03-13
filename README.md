@@ -5,7 +5,7 @@
 
 ---
 
-## 🚀 Focus Areas
+## Focus Areas
 
 - Embedded Systems
 - Device Fingerprinting
@@ -16,7 +16,7 @@
 
 ---
 
-## 📫 Connect With Me
+## Connect With Me
 
 - LinkedIn: https://www.linkedin.com/in/hasanaarif/
 - Email: hasan.ali.arif@hotmail.com
